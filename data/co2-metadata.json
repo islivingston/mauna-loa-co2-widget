@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-24T00:02:56.368Z",
+  "generatedAt": "2026-12-01T02:36:01.348Z",
   "sources": {
     "monthly": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_mm_mlo.csv",
     "weekly": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_weekly_mlo.txt"
@@ -17,16 +17,16 @@
   "latestWeekly": {
     "year": 2026,
     "month": 11,
-    "day": 15,
-    "decimal": 2026.8726,
-    "ppm": 429.02,
+    "day": 22,
+    "decimal": 2026.8918,
+    "ppm": 430.22,
     "days": 5,
-    "oneYearAgo": 426.84,
-    "tenYearsAgo": 403.94,
-    "since1800": 150.9
+    "oneYearAgo": 426.83,
+    "tenYearsAgo": 404.41,
+    "since1800": 151.74
   },
   "rowCounts": {
     "monthly": 824,
-    "weekly": 2720
+    "weekly": 2721
   }
 }
